@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Batalha</title>
+<link rel="stylesheet" href="jogo.css">
+</head>
+<body>
+
+<div class="hud">
+<div>🧑 <span id="vidaJogador">100</span></div>
+<div>🤖 <span id="vidaInimigo">100</span></div>
+</div>
+
+<div class="board">
+<div class="zona zona-inimigo"><div id="inimigo" class="avatar">🤖</div></div>
+<div class="campo">⚔️ Campo</div>
+<div class="zona zona-jogador" id="zonaJogador">
+<div class="slot"></div>
+<div class="slot"></div>
+<div class="slot"></div>
+</div>
+</div>
+
+<div class="mao"></div>
+
+<script src="jogo.js"></script>
+</body>
+</html>

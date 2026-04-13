@@ -1,0 +1,19 @@
+body{margin:0;background:#000;color:white;text-align:center;font-family:Arial}
+.hud{display:flex;justify-content:space-around;padding:10px}
+.board{display:flex;flex-direction:column;align-items:center;justify-content:center;height:60vh}
+.zona{display:flex;justify-content:center;align-items:center;height:30%}
+.slot{width:100px;height:150px;border:2px dashed rgba(255,255,255,0.3);border-radius:12px;position:relative;overflow:hidden}
+.mao{position:fixed;bottom:20px;width:100%;display:flex;justify-content:center;align-items:center;gap:20px}
+.card{width:160px;transition:transform .2s}
+.card:hover{transform:scale(1.1)}
+.card img{width:100%}
+.slot img{width:100%}
+
+.impacto{position:absolute;width:100%;height:100%;background:radial-gradient(circle,rgba(255,0,0,0.8),transparent);animation:explode .3s ease-out}
+@keyframes explode{from{transform:scale(.5);opacity:1}to{transform:scale(1.8);opacity:0}}
+
+.raio{position:absolute;width:5px;height:100px;background:cyan;left:50%;top:0;transform:translateX(-50%);animation:raio .3s linear}
+@keyframes raio{from{height:0;opacity:1}to{height:100px;opacity:0}}
+
+.card-entrando{animation:entrar .3s ease}
+@keyframes entrar{from{transform:translateY(100px) scale(.5);opacity:0}to{transform:translateY(0) scale(1);opacity:1}}
